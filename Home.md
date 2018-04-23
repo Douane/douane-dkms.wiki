@@ -37,4 +37,3 @@ make: *** [dkms] Error 1
 ```
 
 You have to use the `rebuilddkms` Makefile custom action.
-```
